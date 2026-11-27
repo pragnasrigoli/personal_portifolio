@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="400" y2="400" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0F172A"/>
+      <stop offset="1" stop-color="#1E1B4B"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="80" y1="60" x2="320" y2="340" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6366F1"/>
+      <stop offset="1" stop-color="#06B6D4"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg)"/>
+  <circle cx="200" cy="200" r="150" stroke="url(#ring)" stroke-width="2" stroke-opacity="0.45"/>
+  <circle cx="200" cy="148" r="54" fill="url(#ring)" fill-opacity="0.85"/>
+  <path d="M98 328C98 271.667 143.667 226 200 226C256.333 226 302 271.667 302 328" fill="url(#ring)" fill-opacity="0.7"/>
+  <text x="200" y="368" text-anchor="middle" fill="#94A3B8" font-family="monospace" font-size="14">PROFILE IMAGE PLACEHOLDER</text>
+</svg>
